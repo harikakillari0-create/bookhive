@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Collection - BookHive</title>
+
+    <style>
+
+        body {
+            background-color: #FFF8F0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #5B3A29;
+        }
+
+        .book-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .book-card {
+            width: 220px;
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px gray;
+        }
+
+        .book-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+        }
+
+        .book-card h2 {
+            color: #5B3A29;
+            font-size: 20px;
+        }
+
+        .price {
+            color: green;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #F4A261;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #5B3A29;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Book Collection</h1>
+
+    <div class="book-container">
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/10521270-L.jpg"
+                 alt="The Alchemist">
+
+            <h2>The Alchemist</h2>
+
+            <p class="price">₹299</p>
+
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/12547191-L.jpg"
+                 alt="Harry Potter">
+
+            <h2>Harry Potter</h2>
+
+            <p class="price">₹399</p>
+
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/8231856-L.jpg"
+                 alt="Atomic Habits">
+
+            <h2>Atomic Habits</h2>
+
+            <p class="price">₹350</p>
+
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

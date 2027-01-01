@@ -1,0 +1,91 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Cart - BookHive</title>
+
+    <style>
+
+        body {
+            background-color: #FFF8F0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .cart-container {
+            width: 500px;
+            background-color: white;
+            padding: 25px;
+            margin: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px gray;
+        }
+
+        h1 {
+            color: #5B3A29;
+            text-align: center;
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+        }
+
+        .cart-item img {
+            width: 70px;
+            height: 90px;
+            object-fit: contain;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #F4A261;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #5B3A29;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="cart-container">
+
+        <h1>My Shopping Cart</h1>
+
+        <div class="cart-item">
+
+            <img src="https://covers.openlibrary.org/b/id/10521270-L.jpg"
+                 alt="The Alchemist">
+
+            <div>
+                <h3>The Alchemist</h3>
+                <p class="price">₹299</p>
+            </div>
+
+        </div>
+
+        <h3>Total Amount: ₹299</h3>
+
+        <button>Proceed to Checkout</button>
+
+    </div>
+
+</body>
+</html>

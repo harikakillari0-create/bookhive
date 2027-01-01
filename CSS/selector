@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BookHive - Online Bookstore</title>
+
+    <style>
+
+        body {
+            background-color: #FFF8F0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #5B3A29;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 35px;
+        }
+
+        nav {
+            background-color: #F4A261;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #2C2C2C;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .welcome h2 {
+            color: #5B3A29;
+            font-size: 28px;
+        }
+
+        .welcome p {
+            color: #6B6B6B;
+            font-size: 18px;
+        }
+
+        button {
+            background-color: #5B3A29;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #F4A261;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>BookHive</h1>
+        <p>Your Favourite Online Bookstore</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+
+    <div class="welcome">
+        <h2>Welcome to BookHive!</h2>
+        <p>Discover your next favourite book with us.</p>
+        <button onclick="window.location.href='books.html'">Explore Books</button>
+    </div>
+
+</body>
+</html>
+
